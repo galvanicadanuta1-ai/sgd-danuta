@@ -37,6 +37,18 @@ html, body {
   font-weight:700; cursor:pointer; transition: .18s ease;
 }
 #capa button:hover { transform: scale(1.03); background:#ffcc00; }
+/* Identificação documental ISO da capa */
+#capa .registro-iso {
+  position: absolute;
+  top: 35px;
+  right: 30px;
+  color: #d0d0d0;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  z-index: 2;
+}
+
 
   
 /* Container principal */
@@ -167,6 +179,7 @@ p { margin: 0; color: var(--branco); }
 <!-- CAPA -->
 <div id="capa">
   <img src="https://i.imgur.com/jFEH9HU.png" alt="Capa SGD"/>
+  <div class="registro-iso">PR02_F2 - REv.00 - 04/07/2025</div>
   <button onclick="entrar()">Entrar</button>
 </div>
 
